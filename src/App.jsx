@@ -1,3 +1,4 @@
+import { useState } from "react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import BrandsSection from "./components/BrandsSection";
@@ -12,22 +13,24 @@ import Footer from "./components/Footer";
 import WhatsAppFloat from "./components/WhatsAppFloat";
 
 export default function App() {
+  const [activeWhatsApp, setActiveWhatsApp] = useState("523319180519");
+
   return (
     <div className="min-h-screen flex flex-col bg-[#050E1D]">
       <Navbar />
       <main className="flex-grow">
-        <Hero />
+        <Hero whatsappNumber={activeWhatsApp} />
         <BrandsSection />
-        <SimulatorSection whatsappNumber="525500000000" />
+        <SimulatorSection whatsappNumber={activeWhatsApp} />
         <StrategySection />
-        <ProfilesSection whatsappNumber="525500000000" />
-        <AdvisoryBannerSection whatsappNumber="525500000000" />
+        <ProfilesSection whatsappNumber={activeWhatsApp} />
+        <AdvisoryBannerSection whatsappNumber={activeWhatsApp} />
         <TestimonialsSection />
-        <ApplicationWizard whatsappNumber="525500000000" />
+        <ApplicationWizard whatsappNumber={activeWhatsApp} />
         <FAQ />
       </main>
-      <Footer />
-      <WhatsAppFloat phoneNumber="525500000000" />
+      <Footer onSelectAdvisor={(advisor) => setActiveWhatsApp(advisor.waPhone)} />
+      <WhatsAppFloat phoneNumber={activeWhatsApp} />
     </div>
   );
 }

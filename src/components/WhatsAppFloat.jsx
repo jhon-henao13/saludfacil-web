@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { MessageCircle } from "lucide-react";
 
 export default function WhatsAppFloat({
-  phoneNumber = "525500000000", // Reemplaza con el número real con código de país
+  phoneNumber = "523319180519", // Jorge Guzmán (33 1918 0519) / Erika Valdez (33 3488 6327)
   message = "Hola, me gustaría hablar con un asesor sobre arrendamiento médico con SaludFácil.",
 }) {
   const [hovered, setHovered] = useState(false);
@@ -17,7 +17,7 @@ export default function WhatsAppFloat({
       href={whatsappUrl}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Hablar con un asesor por WhatsApp"
+      aria-label="Hablar con un asesor"
       initial={{ opacity: 0, y: 30, scale: 0.9 }}
       animate={{ opacity: 1, y: 0, scale: 1 }}
       transition={{ delay: 0.8, duration: 0.5, ease: "easeOut" }}
