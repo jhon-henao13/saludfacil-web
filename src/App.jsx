@@ -6,6 +6,7 @@ import StrategySection from "./components/StrategySection";
 import ProfilesSection from "./components/ProfilesSection";
 import AdvisoryBannerSection from "./components/AdvisoryBannerSection";
 import TestimonialsSection from "./components/TestimonialsSection";
+import ApplicationWizard from "./components/ApplicationWizard";
 import Footer from "./components/Footer";
 import WhatsAppFloat from "./components/WhatsAppFloat";
 
@@ -21,6 +22,7 @@ export default function App() {
         <ProfilesSection whatsappNumber="525500000000" />
         <AdvisoryBannerSection whatsappNumber="525500000000" />
         <TestimonialsSection />
+        <ApplicationWizard whatsappNumber="525500000000" />
       </main>
       <Footer />
       <WhatsAppFloat phoneNumber="525500000000" />
