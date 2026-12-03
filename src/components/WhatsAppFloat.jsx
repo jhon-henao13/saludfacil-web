@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { MessageCircle } from "lucide-react";
+import WhatsAppIcon from "./WhatsAppIcon";
 
 export default function WhatsAppFloat({
   phoneNumber = "523319180519", // Jorge Guzmán (33 1918 0519) / Erika Valdez (33 3488 6327)
@@ -45,7 +45,7 @@ export default function WhatsAppFloat({
         transition={{ duration: 0.4 }}
         className="relative flex items-center justify-center"
       >
-        <MessageCircle className="w-5 h-5 fill-[#041815] text-[#041815]" />
+        <WhatsAppIcon className="w-5 h-5 text-[#041815]" />
       </motion.div>
 
       {/* Texto */}

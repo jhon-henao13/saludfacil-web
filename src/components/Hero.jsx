@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-import { ShieldCheck, ArrowRight, Award, MessageCircle } from "lucide-react";
+import { ShieldCheck, ArrowRight, Award } from "lucide-react";
+import WhatsAppIcon from "./WhatsAppIcon";
 import heroRight from "../assets/hero-right.jpg";
 
 const fadeUp = {
@@ -115,7 +116,7 @@ export default function Hero({
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl bg-[#FFFFFE]/[0.05] hover:bg-[#FFFFFE]/[0.1] border border-[#7FC8E9]/30 text-[#FFFFFE] font-display font-semibold text-sm sm:text-[15px] transition-all duration-200 whitespace-nowrap"
               >
-                <MessageCircle className="w-4 h-4 text-[#25D366] fill-[#25D366]/20 shrink-0" />
+                <WhatsAppIcon className="w-4 h-4 text-[#25D366] shrink-0" />
                 <span>Hablar por WhatsApp</span>
               </motion.a>
             </motion.div>
