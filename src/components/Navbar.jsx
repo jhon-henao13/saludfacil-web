@@ -4,7 +4,7 @@ import { ArrowRight, Menu, X } from "lucide-react";
 import logo from "../assets/logo.png";
 
 const navLinks = [
-  { label: "Simulador Fiscal", href: "#simulador" },
+  { label: "Simulador", href: "#simulador" },
   { label: "Perfiles", href: "#perfiles" },
   { label: "Comparativa", href: "#comparativa" },
   { label: "Testimonios", href: "#testimonios" },
@@ -60,7 +60,7 @@ export default function Navbar() {
             href="#cotizar"
             className="inline-flex items-center gap-2 bg-[#EA5728] hover:bg-[#d64a1d] text-[#FFFFFE] font-display font-bold text-sm px-5 py-2.5 rounded-xl shadow-glow-orange transition-colors duration-200"
           >
-            <span>Cotizar en 15 Días</span>
+            <span>Cotizar ahora</span>
             <ArrowRight className="w-4 h-4 stroke-[2.5]" />
           </motion.a>
         </div>
@@ -98,7 +98,7 @@ export default function Navbar() {
                 onClick={() => setMobileOpen(false)}
                 className="mt-2 inline-flex items-center justify-center gap-2 bg-[#EA5728] text-[#FFFFFE] font-display font-bold text-sm px-5 py-3 rounded-xl"
               >
-                <span>Cotizar en 15 Días</span>
+                <span>Cotizar ahora</span>
                 <ArrowRight className="w-4 h-4 stroke-[2.5]" />
               </a>
             </div>

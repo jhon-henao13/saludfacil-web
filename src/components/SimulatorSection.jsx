@@ -121,14 +121,14 @@ export default function SimulatorSection({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          className="text-center max-w-2xl mx-auto mb-12 lg:mb-14"
+          className="text-center max-w-3xl mx-auto mb-12 lg:mb-14"
         >
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#7FC8E9]/15 border border-[#0393D3]/25 text-[#0393D3] mb-5">
+          {/* <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#7FC8E9]/15 border border-[#0393D3]/25 text-[#0393D3] mb-5">
             <Calculator className="w-3.5 h-3.5 shrink-0" />
             <span className="text-[11px] font-display font-bold tracking-[0.14em] uppercase">
               Herramienta Financiera Interactiva
             </span>
-          </div>
+          </div> */}
 
           <h2
             id="simulador-heading"

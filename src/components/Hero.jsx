@@ -38,7 +38,7 @@ export default function Hero({
           {/* COLUMNA IZQUIERDA (lg:col-span-5) */}
           <div className="lg:col-span-5 flex flex-col items-start">
             {/* Pill Superior */}
-            <motion.div
+            {/* <motion.div
               variants={fadeUp}
               initial="hidden"
               animate="visible"
@@ -49,7 +49,7 @@ export default function Hero({
               <span className="text-[11px] sm:text-xs font-semibold tracking-[0.08em] text-[#FFFFFE]/90 uppercase">
                 Miembros Activos AMSOFAC • +10 Años en Salud
               </span>
-            </motion.div>
+            </motion.div> */}
 
             {/* Título Principal con Degradado Premium */}
             <motion.h1
@@ -142,10 +142,10 @@ export default function Hero({
 
               <div>
                 <div className="font-display font-extrabold text-2xl sm:text-[28px] text-[#FFFFFE] tracking-tight">
-                  100<span className="text-[#0393D3]">%</span>
+                  <span className="text-[#0393D3]">+</span>10 años
                 </div>
                 <p className="mt-1 text-xs sm:text-sm text-[#FFFFFE]/60">
-                  Renta deducible ISR / IVA
+                  Experiencia en salud
                 </p>
               </div>
 
