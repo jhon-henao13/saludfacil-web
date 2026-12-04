@@ -28,8 +28,8 @@ export default function Navbar() {
       transition={{ duration: 0.5, ease: "easeOut" }}
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-[#050E1D]/90 backdrop-blur-xl border-b border-[#7FC8E9]/15 py-3.5 shadow-lg shadow-black/30"
-          : "bg-transparent py-7"
+          ? "bg-[#FFFFFE]/95 backdrop-blur-xl border-b border-slate-200/90 py-3.5 shadow-sm"
+          : "bg-[#FFFFFE]/90 backdrop-blur-md border-b border-slate-100 py-5"
       }`}
     >
       <div className="max-w-[1380px] mx-auto px-5 sm:px-8 flex items-center justify-between">
@@ -46,7 +46,7 @@ export default function Navbar() {
             <a
               key={item.label}
               href={item.href}
-              className="text-sm font-medium text-[#FFFFFE]/80 hover:text-[#FFFFFE] transition-colors duration-200 relative after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-[#0393D3] after:transition-all after:duration-300 hover:after:w-full"
+              className="text-sm font-medium text-slate-600 hover:text-[#0393D3] transition-colors duration-200 relative after:content-[''] after:absolute after:left-0 after:-bottom-1 after:h-[2px] after:w-0 after:bg-[#0393D3] after:transition-all after:duration-300 hover:after:w-full"
             >
               {item.label}
             </a>
@@ -66,11 +66,17 @@ export default function Navbar() {
         </div>
 
         <button
-          onClick={() => setMobileOpen(!mobileOpen)}
-          aria-label="Abrir menú"
-          className="lg:hidden p-2 rounded-xl bg-white/5 border border-[#7FC8E9]/20 text-[#FFFFFE]"
+          type="button"
+          onClick={() => setMobileOpen((prev) => !prev)}
+          aria-label={mobileOpen ? "Cerrar menú" : "Abrir menú"}
+          aria-expanded={mobileOpen}
+          className="lg:hidden p-2 rounded-xl bg-slate-100 border border-slate-200 text-[#050E1D] hover:bg-slate-200/70 transition-colors"
         >
-          {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
+          {mobileOpen ? (
+            <X className="w-5 h-5" />
+          ) : (
+            <Menu className="w-5 h-5" />
+          )}
         </button>
       </div>
 
@@ -80,7 +86,7 @@ export default function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden bg-[#071326]/95 backdrop-blur-xl border-b border-[#7FC8E9]/15 overflow-hidden"
+            className="lg:hidden bg-[#FFFFFE] border-b border-slate-200 overflow-hidden shadow-lg"
           >
             <div className="px-6 py-6 flex flex-col gap-4">
               {navLinks.map((item) => (
@@ -88,7 +94,7 @@ export default function Navbar() {
                   key={item.label}
                   href={item.href}
                   onClick={() => setMobileOpen(false)}
-                  className="text-base font-medium text-[#FFFFFE]/90 hover:text-[#7FC8E9] py-1 transition-colors"
+                  className="text-base font-medium text-slate-700 hover:text-[#0393D3] py-1 transition-colors"
                 >
                   {item.label}
                 </a>

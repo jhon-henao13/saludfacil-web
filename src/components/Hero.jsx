@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { ShieldCheck, ArrowRight, Award } from "lucide-react";
 import WhatsAppIcon from "./WhatsAppIcon";
-import heroRight from "../assets/hero-right.jpg";
+import heroRight from "../assets/hero-right-2.jpg";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 24 },
@@ -21,15 +21,15 @@ export default function Hero({
   )}`;
 
   return (
-    <section className="relative min-h-screen pt-28 pb-20 lg:pt-36 lg:pb-24 flex items-center overflow-hidden bg-[#050E1D] bg-hero-grid">
-      {/* Iluminación ambiental radial con paleta #0393D3 y #EA5728 */}
+    <section className="relative min-h-screen pt-28 pb-20 lg:pt-36 lg:pb-24 flex items-center overflow-hidden bg-[#FFFFFE]">
+      {/* Iluminación ambiental radial sutil sobre fondo blanco */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-32 -left-32 w-[680px] h-[680px] rounded-full bg-[#0393D3]/[0.16] blur-[140px]"
+        className="pointer-events-none -top-32 -left-32 w-[620px] h-[620px] rounded-full bg-[#7FC8E9]/[0.22] blur-[140px] absolute"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute bottom-10 right-0 w-[520px] h-[520px] rounded-full bg-[#7FC8E9]/[0.08] blur-[130px]"
+        className="pointer-events-none bottom-10 right-0 w-[480px] h-[480px] rounded-full bg-[#0393D3]/[0.10] blur-[130px] absolute"
       />
 
       {/* CONTENEDOR GLOBAL: cambia max-w-[1380px] a max-w-7xl o max-w-[1440px] para ajustar amplitud */}
@@ -58,10 +58,10 @@ export default function Hero({
               initial="hidden"
               animate="visible"
               custom={0.15}
-              className="font-display font-extrabold text-4xl sm:text-5xl xl:text-[54px] leading-[1.08] tracking-[-0.025em] text-[#FFFFFE]"
+              className="font-display font-extrabold text-4xl sm:text-5xl xl:text-[54px] leading-[1.08] tracking-[-0.025em] text-[#050E1D]"
             >
               Equipa tu clínica u hospital{" "}
-              <span className="bg-gradient-to-r from-[#7FC8E9] via-[#0393D3] to-[#7FC8E9] bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-[#0393D3] via-[#0277ab] to-[#7FC8E9] bg-clip-text text-transparent">
                 sin descapitalizarte.
               </span>
             </motion.h1>
@@ -72,19 +72,15 @@ export default function Hero({
               initial="hidden"
               animate="visible"
               custom={0.25}
-              className="mt-6 text-base sm:text-lg text-[#FFFFFE]/80 leading-relaxed"
+              className="mt-6 text-base sm:text-lg text-slate-600 leading-relaxed"
             >
               Arrendamiento puro{" "}
-              <strong className="font-semibold text-[#FFFFFE]">
+              <strong className="font-semibold text-[#050E1D]">
                 100% deducible
               </strong>{" "}
               desde{" "}
-              <span className="font-semibold text-[#7FC8E9]">$300,000 MXN</span>{" "}
-              a plazos de 12 a 60 meses. Aprobación humana en{" "}
-              <strong className="font-semibold text-[#FFFFFE]">
-                10 a 15 días
-              </strong>{" "}
-              bajo nuestra filosofía del{" "}
+              <span className="font-semibold text-[#0393D3]">$300,000 MXN</span>{" "}
+              a plazos de 12 a 60 meses. Aprobación bajo nuestra filosofía del{" "}
               <em className="italic text-[#EA5728] font-semibold">«cómo sí»</em>.
             </motion.p>
 
@@ -114,11 +110,12 @@ export default function Hero({
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl bg-[#FFFFFE]/[0.05] hover:bg-[#FFFFFE]/[0.1] border border-[#7FC8E9]/30 text-[#FFFFFE] font-display font-semibold text-sm sm:text-[15px] transition-all duration-200 whitespace-nowrap"
+                className="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200 hover:border-[#0393D3]/40 text-[#050E1D] font-display font-semibold text-sm sm:text-[15px] transition-all duration-200 whitespace-nowrap shadow-sm"
               >
                 <WhatsAppIcon className="w-4 h-4 text-[#25D366] shrink-0" />
                 <span>Hablar por WhatsApp</span>
               </motion.a>
+
             </motion.div>
 
             {/* Métricas Inferiores */}
@@ -127,34 +124,34 @@ export default function Hero({
               initial="hidden"
               animate="visible"
               custom={0.45}
-              className="mt-11 pt-7 border-t border-[#7FC8E9]/15 w-full grid grid-cols-3 gap-4 sm:gap-6"
+              className="mt-11 pt-7 border-t border-slate-200/90 w-full grid grid-cols-3 gap-4 sm:gap-6"
             >
               <div>
-                <div className="font-display font-extrabold text-2xl sm:text-[28px] text-[#FFFFFE] tracking-tight">
+                <div className="font-display font-extrabold text-2xl sm:text-[28px] text-[#050E1D] tracking-tight">
                   10–15{" "}
-                  <span className="text-[#7FC8E9] text-base sm:text-lg font-bold">
+                  <span className="text-[#0393D3] text-base sm:text-lg font-bold">
                     Días
                   </span>
                 </div>
-                <p className="mt-1 text-xs sm:text-sm text-[#FFFFFE]/60">
+                <p className="mt-1 text-xs sm:text-sm text-slate-500">
                   Aprobación ágil y humana
                 </p>
               </div>
-
+              
               <div>
-                <div className="font-display font-extrabold text-2xl sm:text-[28px] text-[#FFFFFE] tracking-tight">
+                <div className="font-display font-extrabold text-2xl sm:text-[28px] text-[#050E1D] tracking-tight">
                   <span className="text-[#0393D3]">+</span>10 años
                 </div>
-                <p className="mt-1 text-xs sm:text-sm text-[#FFFFFE]/60">
+                <p className="mt-1 text-xs sm:text-sm text-slate-500">
                   Experiencia en salud
                 </p>
               </div>
-
+              
               <div>
-                <div className="font-display font-extrabold text-2xl sm:text-[28px] text-[#FFFFFE] tracking-tight">
+                <div className="font-display font-extrabold text-2xl sm:text-[28px] text-[#050E1D] tracking-tight">
                   $300<span className="text-[#EA5728]">k</span>
                 </div>
-                <p className="mt-1 text-xs sm:text-sm text-[#FFFFFE]/60">
+                <p className="mt-1 text-xs sm:text-sm text-slate-500">
                   Ticket mínimo agrupable
                 </p>
               </div>

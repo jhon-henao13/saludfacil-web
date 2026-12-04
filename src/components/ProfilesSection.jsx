@@ -13,6 +13,10 @@ const PROFILES = [
     checkClass: "text-[#0393D3]",
     ctaText: "Cotizar equipo médico",
     ctaClass: "text-[#0393D3] hover:text-[#0277ab]",
+    tag: "Consultorio privado",
+    image:
+      "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=900&q=80",
+    imageAlt: "Médico especialista evaluando equipo de ultrasonido en consultorio",
     accentBarClass: "from-[#0393D3] to-[#7FC8E9]",
     whatsappMessage:
       "Hola, soy médico especialista y me gustaría cotizar equipo médico con SaludFácil.",
@@ -34,6 +38,10 @@ const PROFILES = [
     ctaText: "Cotizar proyecto hospitalario",
     ctaClass: "text-[#0393D3] hover:text-[#EA5728]",
     accentBarClass: "from-[#0393D3] via-[#7FC8E9] to-[#EA5728]",
+    tag: "Alta especialidad",
+    image:
+      "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=900&q=80",
+    imageAlt: "Equipamiento de diagnóstico e infraestructura hospitalaria",
     whatsappMessage:
       "Hola, represento a una clínica u hospital y me gustaría cotizar un proyecto hospitalario con SaludFácil.",
     benefits: [
@@ -127,7 +135,7 @@ export default function ProfilesSection({
                 custom={index}
                 whileHover={{ y: -5 }}
                 transition={{ duration: 0.25 }}
-                className="group relative rounded-[24px] p-7 sm:p-9 lg:p-10 bg-slate-50/45 hover:bg-[#FFFFFE] border border-slate-200/90 hover:border-[#7FC8E9] shadow-[0_14px_38px_-14px_rgba(5,14,29,0.08)] hover:shadow-[0_24px_55px_-14px_rgba(3,147,211,0.18)] flex flex-col justify-between transition-all duration-300 overflow-hidden"
+                className="group relative rounded-[24px] p-5 sm:p-7 lg:p-8 bg-slate-50/45 hover:bg-[#FFFFFE] border border-slate-200/90 hover:border-[#7FC8E9] shadow-[0_14px_38px_-14px_rgba(5,14,29,0.08)] hover:shadow-[0_24px_55px_-14px_rgba(3,147,211,0.18)] flex flex-col justify-between transition-all duration-300 overflow-hidden"
               >
                 {/* Línea superior sutil que se ilumina en hover */}
                 <div
@@ -136,11 +144,27 @@ export default function ProfilesSection({
                 />
 
                 <div>
-                  {/* Icono */}
-                  <div
-                    className={`w-12 h-12 rounded-xl border flex items-center justify-center my-7 transition-all duration-300 ${profile.iconBoxClass}`}
-                  >
-                    <IconComponent className="w-5 h-5 stroke-[2]" />
+                  
+                  <div className="relative h-44 sm:h-48 w-full rounded-2xl overflow-hidden mb-6 bg-slate-100 border border-slate-200/70">
+                    <img
+                      src={profile.image}
+                      alt={profile.imageAlt}
+                      loading="lazy"
+                      className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#050E1D]/65 via-[#050E1D]/10 to-transparent" />
+
+                    {/* Etiqueta de perfil arriba a la derecha */}
+                    <span className="absolute top-3 right-3 px-3 py-1 rounded-full text-[11px] font-display font-bold bg-[#FFFFFE]/90 backdrop-blur-md text-[#050E1D] border border-white/80 shadow-sm">
+                      {profile.tag}
+                    </span>
+
+                    {/* Icono flotante inferior izquierdo */}
+                    <div
+                      className={`absolute bottom-3 left-3 w-11 h-11 rounded-xl border backdrop-blur-md flex items-center justify-center shadow-md transition-all duration-300 ${profile.iconBoxClass}`}
+                    >
+                      <IconComponent className="w-5 h-5 stroke-[2]" />
+                    </div>
                   </div>
 
                   {/* Título */}
@@ -177,7 +201,7 @@ export default function ProfilesSection({
                 </div>
 
                 {/* Enlace CTA Inferior */}
-                <div className="mt-8 pt-4">
+                <div className="mt-7 pt-2">
                   <a
                     href={waUrl}
                     target="_blank"
