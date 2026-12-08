@@ -1,10 +1,12 @@
 import { motion } from "framer-motion";
 import { Stethoscope, Building2, CheckCircle2, ArrowRight } from "lucide-react";
+import profiles1 from "../assets/profiles-1.jpeg";
+import profiles2 from "../assets/profiles-2.jpeg";
 
 const PROFILES = [
   {
     id: "especialistas",
-    title: "Médicos Especialistas",
+    title: "Consultorio médico",
     description:
       "Ideal para equipar tu consultorio privado (ej. Ultrasonidos) sin desembolsar grandes sumas de contado ni bloquear tus líneas de crédito personales.",
     Icon: Stethoscope,
@@ -14,8 +16,7 @@ const PROFILES = [
     ctaText: "Cotizar equipo médico",
     ctaClass: "text-[#0393D3] hover:text-[#0277ab]",
     tag: "Consultorio privado",
-    image:
-      "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=900&q=80",
+    image: profiles1,
     imageAlt: "Médico especialista evaluando equipo de ultrasonido en consultorio",
     accentBarClass: "from-[#0393D3] to-[#7FC8E9]",
     whatsappMessage:
@@ -39,8 +40,7 @@ const PROFILES = [
     ctaClass: "text-[#0393D3] hover:text-[#EA5728]",
     accentBarClass: "from-[#0393D3] via-[#7FC8E9] to-[#EA5728]",
     tag: "Alta especialidad",
-    image:
-      "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=900&q=80",
+    image: profiles2,
     imageAlt: "Equipamiento de diagnóstico e infraestructura hospitalaria",
     whatsappMessage:
       "Hola, represento a una clínica u hospital y me gustaría cotizar un proyecto hospitalario con SaludFácil.",
@@ -144,7 +144,6 @@ export default function ProfilesSection({
                 />
 
                 <div>
-                  
                   <div className="relative h-44 sm:h-48 w-full rounded-2xl overflow-hidden mb-6 bg-slate-100 border border-slate-200/70">
                     <img
                       src={profile.image}

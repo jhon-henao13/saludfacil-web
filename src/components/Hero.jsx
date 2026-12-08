@@ -177,24 +177,7 @@ export default function Hero({
               </div>
 
               {/* Overlay Superior: Estado de Operación */}
-              <motion.div
-                animate={{ y: [0, -5, 0] }}
-                transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute top-5 left-5 right-5 sm:right-auto bg-[#07152B]/85 backdrop-blur-md border border-[#7FC8E9]/25 rounded-2xl px-4 py-3 flex items-center gap-3.5 shadow-xl"
-              >
-                <span className="relative flex h-3 w-3 shrink-0">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#0393D3] opacity-75" />
-                  <span className="relative inline-flex rounded-full h-3 w-3 bg-[#7FC8E9]" />
-                </span>
-                <div>
-                  <p className="text-xs sm:text-sm font-display font-bold text-[#FFFFFE] leading-tight">
-                    Estado de Operación: Aprobada (12 días)
-                  </p>
-                  <p className="text-[11px] text-[#7FC8E9]/90 mt-0.5">
-                    Account Manager Asignado • Seguro Incluido
-                  </p>
-                </div>
-              </motion.div>
+              
 
               {/* Overlay Inferior Izquierdo: Único Badge Semitransparente Horizontal con Borde */}
               <motion.div
